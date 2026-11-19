@@ -76,6 +76,7 @@ with open(FILE, newline="") as f:
             else:
                 not_due.append((last_touch, name, company, stage))
 
+print("Follow-up list made on", TODAY.strftime("%a, %b %d, %Y"))
 # One call per run, above the part that prints the results.
 holidays = get_holidays(2026)
 print("Contacts per stage:")
