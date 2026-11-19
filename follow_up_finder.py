@@ -86,6 +86,8 @@ print("Possible duplicates to check in GHL:", duplicates)
 print("Due for a follow-up (7 or more days since the last touch):")
 for days, name, company, stage in sorted(due, reverse=True):
     print(" ", name, "at", company, "|", stage, "|", days, "days")
+    if not due:
+    print("  Nobody is due today")
 print("Not due yet, with a suggested touch-by date:")
 for last_touch, name, company, stage in sorted(not_due):
     print(" ", name, "at", company, "|", stage, "| touch by", touch_by(last_touch, holidays).strftime("%a, %b %d"))
